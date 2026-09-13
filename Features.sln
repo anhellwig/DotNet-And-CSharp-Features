@@ -105,6 +105,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		README.md = README.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "C# 15", "C# 15", "{24359DD3-C69C-40F1-BBFC-CDE6BF486EF2}"
+	ProjectSection(SolutionItems) = preProject
+		CSharp\CS15\README.md = CSharp\CS15\README.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -300,6 +305,7 @@ Global
 		{93C85F70-2682-41AF-AA87-5507931D7717} = {2E06047D-AF16-4961-AE72-5C95F8A8E730}
 		{7A1878DB-E57A-4330-A2DC-E1EE53C92435} = {2E06047D-AF16-4961-AE72-5C95F8A8E730}
 		{B6496406-BE41-416E-B1ED-6E6B1D90DA78} = {2E06047D-AF16-4961-AE72-5C95F8A8E730}
+		{24359DD3-C69C-40F1-BBFC-CDE6BF486EF2} = {E758FA0B-CCDC-4E8F-A7E7-7D2913ED2DAF}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {05F434E4-DDBB-4CA8-9D3F-2CF5A3D8CB2B}
