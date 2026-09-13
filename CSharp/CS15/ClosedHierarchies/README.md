@@ -26,3 +26,4 @@ sealed record Developer : Person;
 * [Closed hierarchy patterns](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns#closed-hierarchy-patterns)
 * [`closed` keyword](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/closed)
 * [Feature specification](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-15.0/closed-hierarchies)
+* [Closed class hierarchies (Andrew Lock)](https://andrewlock.net/exploring-the-dotnet-11-preview-4-closed-class-hierarchies/)
