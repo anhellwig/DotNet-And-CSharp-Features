@@ -9,3 +9,4 @@ C# 15 is part of .NET 11 and currently in preview. It will be released in Novemb
 ## Further Information
 
 * [What's new in C# 15](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15)
+* [Top 11 New Features in .NET 11 in 11 Minutes and 11 Seconds!!11! (Ed Andersen)](https://www.youtube.com/watch?v=Qxy8-cKE5pQ)
