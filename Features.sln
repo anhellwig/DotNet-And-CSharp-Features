@@ -124,6 +124,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExtensionIndexers", "CSharp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabeledBreakAndContinue", "CSharp\CS15\LabeledBreakAndContinue\LabeledBreakAndContinue.csproj", "{ED59E8B8-F8CE-4EFD-B612-B246966ED6CF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MemorySafety", "CSharp\CS15\MemorySafety\MemorySafety.csproj", "{49540649-74CA-4850-887D-A0560AFCCA8D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -298,6 +300,10 @@ Global
 		{ED59E8B8-F8CE-4EFD-B612-B246966ED6CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ED59E8B8-F8CE-4EFD-B612-B246966ED6CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ED59E8B8-F8CE-4EFD-B612-B246966ED6CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49540649-74CA-4850-887D-A0560AFCCA8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49540649-74CA-4850-887D-A0560AFCCA8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49540649-74CA-4850-887D-A0560AFCCA8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49540649-74CA-4850-887D-A0560AFCCA8D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -351,6 +357,7 @@ Global
 		{1A3C7D54-CA44-421A-94B4-EC2AD16C2C11} = {24359DD3-C69C-40F1-BBFC-CDE6BF486EF2}
 		{261BC57D-1325-4F04-A033-205754484227} = {24359DD3-C69C-40F1-BBFC-CDE6BF486EF2}
 		{ED59E8B8-F8CE-4EFD-B612-B246966ED6CF} = {24359DD3-C69C-40F1-BBFC-CDE6BF486EF2}
+		{49540649-74CA-4850-887D-A0560AFCCA8D} = {24359DD3-C69C-40F1-BBFC-CDE6BF486EF2}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {05F434E4-DDBB-4CA8-9D3F-2CF5A3D8CB2B}
