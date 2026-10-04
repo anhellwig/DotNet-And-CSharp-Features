@@ -11,3 +11,5 @@ For more detailed explanations and examples, please refer to the individual READ
 * [Nick Chapsas: What's new in C# 14 & .NET 10](https://www.youtube.com/watch?v=M5BOO35688A)
 * [Ed Andersen: C# 14 in .NET 10 is amazing](https://www.youtube.com/watch?v=RTFdUBKQres)
 * [Nick Chapsas: Big Breaking Changes in .NET 10](https://www.youtube.com/watch?v=tT_i1qAkTFA)
+* [Die Neuerungen von C# 14 praktisch erklärt (Holger Schwichtenberg)](https://www.heise.de/ratgeber/Softwareentwicklung-Die-Neuerungen-von-C-14-praktisch-erklaert-11131309.html) (🇩🇪,€)
+* [C# 14: Die Neuerungen in der Praxis (Holger Schwichtenberg)](https://www.heise.de/select/ix/2026/2/2528607081477767963) (🇩🇪,€)
