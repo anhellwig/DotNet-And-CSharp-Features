@@ -38,3 +38,4 @@ for (int i = 0; i < strings.Length; i++)
 
 * [Language reference](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/jump-statements)
 * [Feature specification](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-15.0/labeled-break-continue)
+* [Labeled Loops in C# 15 (Tim Corey)](https://www.youtube.com/watch?v=bVBSpr-FZxs)

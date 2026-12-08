@@ -25,3 +25,4 @@ switch (result)
 
 * [Language reference](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/union)
 * [Feature specification](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-15.0/unions)
+* [Unions in C# 15 and When to Use Them (Tim Corey)](https://www.youtube.com/watch?v=ygXPTEKMpYg)
